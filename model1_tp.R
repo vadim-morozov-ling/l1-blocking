@@ -54,7 +54,7 @@ pairs |>
   group_by(true_boundary) |> 
   summarize(
     mean_tp = mean(tp),
-    min_to = min(tp),
+    min_tp = min(tp),
     max_tp = max(tp),
     n = n()
   )
