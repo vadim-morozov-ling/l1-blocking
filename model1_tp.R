@@ -77,7 +77,7 @@ pairs |>
 pairs <- pairs |> 
   mutate(
     dip = tp < lag(tp) & tp < lead(tp),
-    dip - coalesce(dip, FALSE)
+    dip = coalesce(dip, FALSE)
   )
 
 #7 — Score the learner
